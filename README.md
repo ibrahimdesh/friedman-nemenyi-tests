@@ -1,0 +1,1 @@
+# friedman-nemenyi-tests
