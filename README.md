@@ -1,4 +1,4 @@
-# PROJECT: Evaluation of Classification Algorithms for Spam Detection using Friedman and Nemenyi Tests  
+# Evaluation of Classification Algorithms for Spam Detection using Friedman and Nemenyi Tests  
 AUTHOR: Ibrahim Dodo
 DATE: Dec 12, 2025
 
